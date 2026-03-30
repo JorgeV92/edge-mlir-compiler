@@ -1,0 +1,5 @@
+add_subdirectory(Dialect/Edge)
+add_subdirectory(Transforms)
+add_subdirectory(Conversion/EdgeToLinalg)
+add_subdirectory(Frontend)
+add_subdirectory(Reference)

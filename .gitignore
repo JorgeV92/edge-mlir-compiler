@@ -1,0 +1,10 @@
+# Build artifacts
+build/
+*/build/
+cmake-build-*/
+
+# Personal/local notes
+notes.md
+
+# Local docs
+docs/

@@ -1,0 +1,7 @@
+@LIT_SITE_CFG_IN_HEADER@
+
+config.edge_obj_root = "@CMAKE_BINARY_DIR@"
+config.edge_tools_dir = "@EDGE_TOOLS_DIR@"
+config.llvm_tools_dir = "@LLVM_TOOLS_BINARY_DIR@"
+
+lit_config.load_config(config, "@CMAKE_CURRENT_SOURCE_DIR@/lit.cfg.py")
